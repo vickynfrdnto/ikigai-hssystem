@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IKIGAI React</title>
+    <!-- Tailwind CDN (quick) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              hotstone: {
+                100: '#f5f0e6',
+                200: '#e8d8c5',
+                300: '#d4b79f',
+                400: '#b38d6a',
+                500: '#8b6b4b',
+                600: '#6d563c'
+              },
+              serenity: {
+                100: '#e6f2f2',
+                200: '#b3d9d9',
+                300: '#80bfbf',
+                400: '#4da6a6',
+                500: '#1a8c8c',
+                600: '#147070'
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <link rel="icon" href="/favicon.ico" />
+  </head>
+  <body class="min-h-screen">
+    <div id="root"></div>
+    <!-- optional: include huggingface badge script if you want -->
+  </body>
+</html>
